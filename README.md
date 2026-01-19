@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **AI/ML and Data Analytics**
 
-- 👨‍💻 All of my projects are available at [https://www.linkedin.com/in/sooraj-kumar-830272224/](https://www.linkedin.com/in/sooraj-kumar-830272224/)
+- 👨‍💻 All of my projects are available at https://github.com/sooraj-kumar123
 
 - 📫 How to reach me **soorajk.9900@gmail.com**
 
