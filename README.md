@@ -1,10 +1,9 @@
 <h1 align="center">Hi 👋, I'm Sooraj</h1>
 <h3 align="center">A passionate AI/ML Engineer and Data Analyst</h3>
-<img align="right" alt="coding" width="400" scr="<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/c69c4d81-bb5a-41ae-b036-c57ba446ab55" />
-">
+
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sooraj-kumar123&label=Profile%20views&color=0e75b6&style=flat" alt="sooraj-kumar123" /> </p>
 
-- 🌱 I’m currently learning **AI/ML, Data Analytics**
+- 🌱 I’m currently learning **AI/ML and Data Analytics**
 
 - 👨‍💻 All of my projects are available at [https://www.linkedin.com/in/sooraj-kumar-830272224/](https://www.linkedin.com/in/sooraj-kumar-830272224/)
 
